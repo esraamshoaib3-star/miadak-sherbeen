@@ -1,0 +1,39 @@
+{
+  "name": "ميعادك شربين — حجز وإدارة المواعيد",
+  "short_name": "ميعادك",
+  "description": "احجز موعدك في عيادات وصالونات وسناتر شربين، وصاحب المكان يدير حجوزاته من موبايله.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "categories": [
+    "business",
+    "productivity",
+    "health"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
