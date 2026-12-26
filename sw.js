@@ -3,7 +3,7 @@
    فمفيش أي طلب لمكتبة خارجية وقت الفتح.
    لما ترفعي نسخة جديدة، غيّري الرقم في CACHE_NAME (v3 → v4)
    عشان الأجهزة تسيب النسخة القديمة. */
-const CACHE_NAME = 'miadak-sherbeen-v3';
+const CACHE_NAME = 'miadak-sherbeen-v4';
 
 // ملفات التطبيق نفسها — كلها محلية وبتتخزن مع التثبيت
 const SHELL = [
