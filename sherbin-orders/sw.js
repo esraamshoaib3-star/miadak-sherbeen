@@ -1,5 +1,5 @@
 /* طلبات شربين — offline shell */
-var CACHE = "shirbin-v2";
+var CACHE = "shirbin-v3";
 var FILES = ["./", "index.html", "cairo-ar.woff2", "manifest.webmanifest",
              "icon-192.png", "icon-512.png", "apple-touch-icon-180.png", "favicon.svg",
              "splash-art.webp"];
